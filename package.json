@@ -1,0 +1,13 @@
+{
+  "name": "about-school",
+  "version": "1.0.0",
+  "description": "Tools for exporting filtered Emir.ua products to Excel",
+  "main": "scrape_emir.js",
+  "scripts": {
+    "start": "node scrape_emir.js --help"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
